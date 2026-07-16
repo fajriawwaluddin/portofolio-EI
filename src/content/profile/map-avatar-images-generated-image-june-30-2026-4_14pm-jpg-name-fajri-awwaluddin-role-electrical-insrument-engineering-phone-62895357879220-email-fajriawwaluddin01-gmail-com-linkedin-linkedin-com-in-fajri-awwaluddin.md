@@ -1,6 +1,6 @@
 ---
 name: Fajri Awwaluddin
-avatar: /images/generated-image-june-30-2026-4_14pm.jpg
+avatar: /images/icon-512-maskable.png
 role: Electrical & Insrument Engineering
 phone: "62895357879220"
 email: fajriawwaluddin01@gmail.com
